@@ -1,0 +1,9 @@
+Rattle for Claude Code (community packaging)
+Copyright 2026 Md. Fakhrul Alam Shuvo (fakhrul62)
+
+This is an unofficial community project. It is not made, endorsed or supported by Anthropic PBC.
+
+skills/rattle and skills/antt are copied unchanged from https://github.com/anthropics/rattle
+(commit 3237c1496, "Initial release").
+  Copyright 2026 Anthropic PBC
+  Licensed under the Apache License, Version 2.0.

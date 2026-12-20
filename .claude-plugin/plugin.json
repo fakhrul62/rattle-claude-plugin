@@ -1,0 +1,19 @@
+{
+  "name": "rattle",
+  "version": "0.1.0",
+  "description": "Write and prove Rattle programs and AnTT proofs: the two skills from anthropics/rattle, unchanged, plus a skill that finds or sets up a Rattle checkout. Unofficial community packaging.",
+  "author": {
+    "name": "Md. Fakhrul Alam Shuvo",
+    "url": "https://github.com/fakhrul62"
+  },
+  "homepage": "https://github.com/fakhrul62/rattle-claude-plugin",
+  "repository": "https://github.com/fakhrul62/rattle-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "rattle",
+    "antt",
+    "formal-verification",
+    "proofs"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

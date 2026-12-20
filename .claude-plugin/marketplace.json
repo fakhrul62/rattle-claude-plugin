@@ -1,0 +1,15 @@
+{
+  "name": "rattle-community",
+  "description": "Community Claude Code plugins for Rattle and AnTT (unofficial).",
+  "owner": {
+    "name": "Md. Fakhrul Alam Shuvo",
+    "url": "https://github.com/fakhrul62"
+  },
+  "plugins": [
+    {
+      "name": "rattle",
+      "source": "./",
+      "description": "Write and prove Rattle programs and AnTT proofs (unofficial packaging of the skills in anthropics/rattle)."
+    }
+  ]
+}
