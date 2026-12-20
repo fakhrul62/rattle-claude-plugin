@@ -1,6 +1,6 @@
 {
   "name": "rattle",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write and prove Rattle programs and AnTT proofs: the two skills from anthropics/rattle, unchanged, plus a skill that finds or sets up a Rattle checkout. Unofficial community packaging.",
   "author": {
     "name": "Md. Fakhrul Alam Shuvo",
